@@ -1,7 +1,7 @@
-package com.example.helloworld.exception;
+package com.example.lab2.exception;
 
-import com.example.helloworld.model.Request;
-import com.example.helloworld.model.Response;
+import com.example.lab2.model.Request;
+import com.example.lab2.model.Response;
 import org.springframework.http.ResponseEntity;
 import org.springframework.http.converter.HttpMessageNotReadableException;
 import org.springframework.web.bind.MethodArgumentNotValidException;

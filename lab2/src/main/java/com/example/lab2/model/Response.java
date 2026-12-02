@@ -1,4 +1,4 @@
-package com.example.helloworld.model;
+package com.example.lab2.model;
 
 import lombok.Builder;
 import lombok.Data;

@@ -1,4 +1,4 @@
-package com.example.helloworld.model;
+package com.example.lab2.model;
 
 import jakarta.validation.constraints.Max;
 import jakarta.validation.constraints.Min;

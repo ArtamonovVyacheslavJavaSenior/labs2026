@@ -1,10 +1,10 @@
-package com.example.helloworld.controller;
+package com.example.lab2.controller;
 
-import com.example.helloworld.exception.UnsupportedCodeException;
-import com.example.helloworld.exception.ValidationFailedException;
-import com.example.helloworld.model.Request;
-import com.example.helloworld.model.Response;
-import com.example.helloworld.service.ValidationService;
+import com.example.lab2.exception.UnsupportedCodeException;
+import com.example.lab2.exception.ValidationFailedException;
+import com.example.lab2.model.Request;
+import com.example.lab2.model.Response;
+import com.example.lab2.service.ValidationService;
 import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;

@@ -1,4 +1,4 @@
-package com.example.helloworld.service;
+package com.example.lab2.service;
 
 import org.springframework.stereotype.Service;
 

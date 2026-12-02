@@ -1,4 +1,4 @@
-package com.example.helloworld.service;
+package com.example.lab2.service;
 
 public interface ValidationService {
 

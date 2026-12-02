@@ -1,4 +1,4 @@
-package com.example.helloworld.exception;
+package com.example.lab2.exception;
 
 public class UnsupportedCodeException extends RuntimeException {
 
